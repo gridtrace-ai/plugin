@@ -1,0 +1,18 @@
+{
+  "name": "gridtrace",
+  "displayName": "Gridtrace",
+  "version": "2.0.0",
+  "description": "Official Gridtrace Team plugin for German power market, renewable plant, grid constraint and EEG analysis via MCP and deterministic Python time-series tools.",
+  "author": {
+    "name": "Gridtrace",
+    "url": "https://gridtrace.ai"
+  },
+  "homepage": "https://gridtrace.ai/en/api/",
+  "icon": "./assets/icon.png",
+  "mcpServers": {
+    "gridtrace": {
+      "type": "http",
+      "url": "https://api.gridtrace.ai/mcp"
+    }
+  }
+}

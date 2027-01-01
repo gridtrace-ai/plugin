@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gridtrace": {
+      "type": "http",
+      "url": "https://api.gridtrace.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:GRIDTRACE_API_KEY}"
+      }
+    }
+  }
+}

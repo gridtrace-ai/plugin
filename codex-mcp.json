@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gridtrace": {
+      "type": "http",
+      "url": "https://api.gridtrace.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+Gridtrace Plugin License
+
+Copyright (c) 2026-2027 Coalescence OÜ, Tallinn, Estonia. All rights reserved.
+
+1. Customers whose Gridtrace plan includes the API and the MCP server, and the
+   users of these customers, may install and run this plugin, and adapt it for
+   their own use, in order to work with Gridtrace.
+
+2. Any other use, in particular redistribution, publication of modified versions
+   and use with another data service, requires the prior written consent of
+   Coalescence OÜ.
+
+3. This license covers the plugin only. Access to Gridtrace data and the use of
+   that data are governed by the Gridtrace terms of service.
+
+4. The plugin is provided "as is", without warranty of any kind. Liability is
+   governed by the Gridtrace terms of service and is otherwise excluded to the
+   extent permitted by law.
+
+Contact: contact@gridtrace.ai

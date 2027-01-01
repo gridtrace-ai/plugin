@@ -1,0 +1,16 @@
+{
+  "name": "gridtrace",
+  "description": "German power market, renewable plant, grid constraint and EEG data from Gridtrace.",
+  "owner": {
+    "name": "Gridtrace",
+    "url": "https://gridtrace.ai"
+  },
+  "plugins": [
+    {
+      "name": "gridtrace",
+      "source": "./",
+      "description": "German power market, renewable plant, grid constraint and EEG data from Gridtrace.",
+      "category": "data"
+    }
+  ]
+}

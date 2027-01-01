@@ -1,0 +1,29 @@
+{
+  "name": "gridtrace",
+  "version": "2.0.0",
+  "description": "Official Gridtrace Team plugin for German power market, renewable plant, grid constraint and EEG analysis via MCP and deterministic Python time-series tools.",
+  "author": {
+    "name": "Gridtrace",
+    "url": "https://gridtrace.ai"
+  },
+  "homepage": "https://gridtrace.ai/en/api/",
+  "skills": "./skills/",
+  "mcpServers": "./codex-mcp.json",
+  "interface": {
+    "displayName": "Gridtrace",
+    "shortDescription": "German power market & plant API",
+    "category": "Data & Analytics",
+    "capabilities": [
+      "Interactive"
+    ],
+    "developerName": "Gridtrace",
+    "websiteURL": "https://gridtrace.ai",
+    "brandColor": "#0000FF",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "How much market premium did Windpark Düsedau II lose to negative prices in 2025?",
+      "Which battery storage systems above 50 MW were commissioned this year?"
+    ]
+  }
+}

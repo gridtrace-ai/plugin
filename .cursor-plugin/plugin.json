@@ -1,0 +1,7 @@
+{
+  "name": "gridtrace",
+  "version": "2.0.0",
+  "description": "Official Gridtrace Team plugin for German power market, renewable plant, grid constraint and EEG analysis.",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json"
+}

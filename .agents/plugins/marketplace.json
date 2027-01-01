@@ -1,0 +1,20 @@
+{
+  "name": "gridtrace",
+  "interface": {
+    "displayName": "Gridtrace"
+  },
+  "plugins": [
+    {
+      "name": "gridtrace",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}
