@@ -82,7 +82,7 @@ class GridtraceClient:
         headers = {
             "Authorization": f"Bearer {self.api_key}",
             "Accept": "application/json",
-            "User-Agent": "gridtrace-plugin/2.0.0",
+            "User-Agent": "gridtrace-plugin/2.0.1",
         }
         raw_body: bytes | None = None
         if json_body is not None:

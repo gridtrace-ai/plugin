@@ -1,6 +1,6 @@
 {
   "name": "gridtrace",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Official Gridtrace Team plugin for German power market, renewable plant, grid constraint and EEG analysis via MCP and deterministic Python time-series tools.",
   "author": {
     "name": "Gridtrace",
